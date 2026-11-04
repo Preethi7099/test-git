@@ -1,1 +1,1 @@
-print("hellow this is a git test")
+print("hello this is a git test")
